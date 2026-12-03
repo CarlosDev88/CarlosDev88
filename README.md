@@ -24,7 +24,7 @@ Open to <b>remote</b> roles as Senior Frontend Engineer or frontend-focused Full
 
 <p>
   <a href="https://github.com/CarlosDev88/jurisprudence-jsf-viewstate-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="card-scraper-dark.svg"><img src="card-scraper-light.svg" alt="Case-law scraper for a legacy JSF portal" width="49%"></picture></a>
-  <a href="https://github.com/CarlosDev88/real-estate-credit-backoffice"><picture><source media="(prefers-color-scheme: dark)" srcset="card-backoffice-dark.svg"><img src="card-backoffice-light.svg" alt="Real-estate credit backoffice: Django REST backend for credit applications, in progress" width="49%"></picture></a>
+  <a href="https://github.com/CarlosDev88/real-estate-credit-backoffice"><picture><source media="(prefers-color-scheme: dark)" srcset="card-backoffice-dark.svg"><img src="card-backoffice-light.svg" alt="Real-estate credit backoffice: completed full-stack MVP with a buyer portal, 2,124 API access checks and 30% less initial dossier JavaScript" width="49%"></picture></a>
 </p>
 
 <p>
@@ -75,7 +75,7 @@ Busco trabajo **remoto** como Senior Frontend Engineer o Full Stack con foco en 
 - **[Job Tracker](https://github.com/CarlosDev88/Job-Tracker):** convierte publicaciones de empleo de cuatro fuentes en una lista corta y ordenada. En una corrida real pasó de 1.017 publicaciones a 74 relevantes.
 - **[Arnés de agentes](https://github.com/CarlosDev88/agent-harness):** el flujo con el que llevé 4 tickets de scrapers a producción en paralelo, con un worktree por ticket, agentes que ejecutan, auditan y prueban, y mi aprobación en cada paso.
 - **[Scraper de jurisprudencia](https://github.com/CarlosDev88/jurisprudence-jsf-viewstate-scraper):** scraper HTTP sin navegador para un portal legacy, con recuperación de sesión, backoff y checkpoint/resume. 21 tests.
-- **[Backoffice de crédito inmobiliario](https://github.com/CarlosDev88/real-estate-credit-backoffice)** (en construcción): backend en Django REST para solicitudes de crédito inmobiliario en Colombia, con CRM, productos bancarios, checklist de documentos, radicaciones manuales ante bancos y un portal para el comprador.
+- **[Backoffice de crédito inmobiliario](https://github.com/CarlosDev88/real-estate-credit-backoffice)** (MVP terminado): plataforma full stack con Next.js y Django REST para gestionar expedientes, cargue de documentos desde el portal del comprador y radicaciones bancarias. [Ver demo de 3:50](https://youtu.be/s6NmwocUDGA).
 - **[Pipeline de datos de e-commerce](https://github.com/CarlosDev88/ecommerce-data-pipeline)** (en construcción): catálogos reales de tiendas VTEX y datos sintéticos guiados por reglas de negocio.
 - **[Ejemplo full stack en VTEX IO](https://github.com/CarlosDev88/vtex-react-app-fortune-cookie):** tema de tienda, app React, app de Admin y servicio Node.js con Master Data.
 
